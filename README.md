@@ -14,7 +14,6 @@
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-terms_%26_translations-4479A1?logo=mysql&logoColor=white">
   <img alt="Neo4j optional" src="https://img.shields.io/badge/Neo4j-optional-018BFF?logo=neo4j&logoColor=white">
   <img alt="LLM optional" src="https://img.shields.io/badge/LLM-OpenAI_compatible-111111">
-  <img alt="Languages" src="https://img.shields.io/badge/languages-zh_en_ar_ja_ko_fr-bf8700">
 </p>
 
 # Terminology System
