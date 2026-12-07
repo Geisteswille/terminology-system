@@ -1,3 +1,22 @@
+<p align="center">
+  <img src="./cover.png" alt="Terminology System cover" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white"></a>
+  <a href="https://nodejs.org/"><img alt="Node.js 20+" src="https://img.shields.io/badge/node.js-20%2B-339933?logo=nodedotjs&logoColor=white"></a>
+  <a href="https://github.com/Geisteswille/terminology-system/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Geisteswille/terminology-system?logo=github&label=stars&color=yellow"></a>
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+</p>
+
+<p align="center">
+  <img alt="FAISS semantic recall" src="https://img.shields.io/badge/FAISS-semantic_recall-2ea44f">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-terms_%26_translations-4479A1?logo=mysql&logoColor=white">
+  <img alt="Neo4j optional" src="https://img.shields.io/badge/Neo4j-optional-018BFF?logo=neo4j&logoColor=white">
+  <img alt="LLM optional" src="https://img.shields.io/badge/LLM-OpenAI_compatible-111111">
+  <img alt="Languages" src="https://img.shields.io/badge/languages-zh_en_ar_ja_ko_fr-bf8700">
+</p>
+
 # Terminology System
 
 [English](#english) | [中文](#zhongwen)
