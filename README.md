@@ -2,14 +2,6 @@
 
 [English](#english) | [中文](#zhongwen)
 
----
-
-<a id="english"></a>
-
-## Terminology System
-
-[English](#english) | [中文](#zhongwen)
-
 **Contents:** [Scope](#scope) · [Requirements](#requirements) · [Configuration](#configuration) · [Getting started](#getting-started) · [Replacing the sample terms](#replacing-the-sample-terms) · [Adapting prompts for another domain](#adapting-prompts-for-another-domain) · [What not to commit](#what-not-to-commit)
 
 Terminology System is a multilingual terminology retrieval framework. It provides a reusable retrieval pipeline rather than a complete terminology database. The core path uses FAISS for semantic recall and MySQL for term records, categories, and multilingual translations. A knowledge graph and a language model are optional and are not required for a minimal setup.
@@ -259,7 +251,7 @@ This project is released under the MIT License. See `LICENSE`.
 
 <a id="zhongwen"></a>
 
-## 术语系统
+# 术语系统
 
 [English](#english) | [中文](#zhongwen)
 
