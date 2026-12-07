@@ -6,7 +6,7 @@
 
 <a id="english"></a>
 
-## English
+## Terminology System
 
 [English](#english) | [中文](#zhongwen)
 
@@ -259,7 +259,7 @@ This project is released under the MIT License. See `LICENSE`.
 
 <a id="zhongwen"></a>
 
-## 中文
+## 术语系统
 
 [English](#english) | [中文](#zhongwen)
 
