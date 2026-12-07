@@ -16,6 +16,16 @@
   <img alt="LLM optional" src="https://img.shields.io/badge/LLM-OpenAI_compatible-111111">
 </p>
 
+<p align="center">
+  <strong>Bronze Award</strong> — AI Agent for Education group, AI for Teaching and Learning track<br>
+  <a href="https://diidea.pku.edu.cn/competition2026/education.html">3rd Global Digital Intelligence Education Innovation Competition</a>
+</p>
+
+<p align="center">
+  <strong>铜奖</strong> — AI教育智能体赛组，AI for Teaching and Learning 赛道<br>
+  <a href="https://diidea.pku.edu.cn/competition2026/education.html">第三届全球数智教育创新大赛</a>
+</p>
+
 # Terminology System
 
 [English](#english) | [中文](#zhongwen)
