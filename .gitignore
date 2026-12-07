@@ -1,0 +1,14 @@
+.env
+weblog/
+*.log
+node_modules/
+frontend/dist/
+__pycache__/
+.venv/
+venv/
+*.pyc
+.Python
+.DS_Store
+backend/indexes/*.faiss
+backend/indexes/*.json
+!backend/indexes/.gitkeep
